@@ -81,3 +81,7 @@ County contact details
 * affirm under penalty of perjury that I am eligible to vote
 
 ![step 9](https://peknet.com/~karpet/ksvotes.org/step9-email-affirm-checkbox.png)
+
+## Retained information
+
+v1 current stores all information gathered during the registration process.
