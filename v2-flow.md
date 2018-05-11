@@ -49,6 +49,8 @@ Form with:
 
 ## Step 3
 
+Form with:
+
 * Home address (required)
 * Apt/Lot (optional)
 * City/Town (required)
@@ -67,9 +69,13 @@ If validation succeeds, display the normalized address as part of Step 4, but *d
 
 Display validated, normalized address.
 
+Form with:
+
 * Choice of party (dropdown, required)
 
 ## Step 5
+
+Form with:
 
 * Identification
 
@@ -79,7 +85,7 @@ NOTE: we may combine Steps 4 and 5 based on user feedback. The Identification sc
 
 NVRIS form preview. Important that we cache this image in the session so that user clicks "back" after signing that we can persist the preview. Should invalidate the cache if user clicks "back" to re-enter any information.
 
-Include signing box between preview image.
+Include signing box beneath preview image.
 
 ## Step 7
 
@@ -88,3 +94,7 @@ NVRIS signed form preview.
 Include County contact information, including email address. We have county already from Step 0.
 
 Include "I affirm that..." checkbox between the signed form preview image.
+
+## Step 8
+
+Confirmation receipt. No form. If we get to (b) advanced ballot feature, then a link to begin that flow.
